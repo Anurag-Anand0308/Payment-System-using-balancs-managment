@@ -1,0 +1,1 @@
+// express(), middleware setup (cors, express.json), and route mounting (app.use('/api/users', userRoutes)).
